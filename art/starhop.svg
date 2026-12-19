@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-3 -3 69 20" shape-rendering="crispEdges">
+  <defs>
+    <linearGradient id="ice" x2="0" y2="1">
+      <stop stop-color="#fff"/><stop offset=".46" stop-color="#fffbff"/>
+      <stop offset=".47" stop-color="#e8eaff"/><stop offset=".84" stop-color="#c3ceff"/>
+      <stop offset=".85" stop-color="#a2acf6"/>
+    </linearGradient>
+    <linearGradient id="gold" x2="0" y2="1">
+      <stop stop-color="#fffaad"/><stop offset=".18" stop-color="#ffe871"/>
+      <stop offset=".46" stop-color="#ffda4d"/><stop offset=".47" stop-color="#ffc035"/>
+      <stop offset=".84" stop-color="#ffa32e"/><stop offset=".85" stop-color="#ff822e"/>
+    </linearGradient>
+    <g id="star" fill-rule="evenodd">
+      <path d="M1 0H8V2.5H3V4H7V5H8V10H7V11H0V8.5H5V7H1V6H0V1H1Z"/>
+      <path d="M9 0H17V3H14.5V11H11.5V3H9Z"/>
+      <path d="M19 0H25V1H26V11H23V8H21V11H18V1H19ZM21 2.5V5.5H23V2.5Z"/>
+      <path d="M27 0H34V1H35V6H34V7H35V11H32V8H31V7H30V11H27ZM30 2.5V4.5H32V2.5Z"/>
+    </g>
+    <g id="hop" fill-rule="evenodd">
+      <path d="M37 0H40V4H42V0H45V11H42V7H40V11H37Z"/>
+      <path d="M47 0H53V1H54V10H53V11H47V10H46V1H47ZM49 2.5V8.5H51V2.5Z"/>
+      <path d="M55 0H62V1H63V7H62V8H58V11H55ZM58 2.5V5.5H60V2.5Z"/>
+    </g>
+    <g id="word"><use xlink:href="#star"/><use xlink:href="#hop"/></g>
+  </defs>
+  <g stroke="#100d25" stroke-width="2.8" fill="#100d25">
+    <use xlink:href="#word" y="3"/><use xlink:href="#word"/>
+  </g>
+  <use xlink:href="#word" y="2.4" fill="#35205e" stroke="#35205e" stroke-width="1.5"/>
+  <use xlink:href="#word" stroke="#281948" stroke-width="1.5"/>
+  <use xlink:href="#star" y="1.55" fill="#6f56b6"/>
+  <use xlink:href="#hop" y="1.55" fill="#c84f3e"/>
+  <use xlink:href="#star" fill="url(#ice)"/>
+  <use xlink:href="#hop" fill="url(#gold)"/>
+  <path fill="#fff" d="M37 0h3v.6h-3zM47 0h4v.6h-4zM55 0h5v.6h-5z"/>
+</svg>

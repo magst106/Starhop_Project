@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 30" shape-rendering="crispEdges">
+  <!-- Helmet and spacesuit silhouette -->
+  <path fill="#14122e" d="M12 0h12v1h3v2h2v2h2v3h1v8h-2v2h-2v1h4v1h2v5h-2v1h-5v3h-2v1h-6v-2h-2v-2h-4v2H7v-1H4v-2H2v-5H0V10h2V8h4V5h2V3h2V1h2z"/>
+  <!-- Rocket pack -->
+  <path fill="#ff853f" d="M1 11h2V9h4v10H1z"/>
+  <path fill="#ffdd7c" d="M2 11h4v2H2z"/>
+  <path fill="#b54243" d="M1 16h5v3H1z"/>
+  <!-- Boots, hands and body -->
+  <path fill="#8685bc" d="M3 20h9v2h6v-3h10v1h4v1h1v3h-2v1h-5v3h-2v1h-5v-2h-1v-2h-6v2H7v-1H5v-2H3z"/>
+  <path fill="#e4edff" d="M4 20h4v4H6v-1H4zm5 2h4v2H9zm11 2h4v2h-4zm7-4h4v1h1v2h-5z"/>
+  <path fill="#fff" d="M4 20h3v2H4zm16 4h3v1h-3zm8-4h3v2h-3z"/>
+  <path fill="#454572" d="M7 24h2v2H7zm16 3h3v1h-3zm2-6h2v4h-2z"/>
+  <path fill="#fc6237" d="M8 17h16v5h-3v2h-7v-2H8z"/>
+  <path fill="#ffa442" d="M9 19h13v2H9z"/>
+  <!-- Helmet -->
+  <path fill="#a3a4d5" d="M12 1h12v1h3v2h2v2h1v3h1v6h-2v2h-2v2h-4v1H12v-1H9v-2H7v-2H6V8h1V6h2V4h2V2h1z"/>
+  <path fill="#e6edff" d="M12 1h12v1h3v2h2v3H17v2h-3v7h3v2h-6v-2H9v-2H7V8h1V6h1V4h2V2h1z"/>
+  <path fill="white" d="M13 1h10v1h3v2h-9v1h-4v2H9V5h2V3h2z"/>
+  <path fill="#4f527f" d="M6 9h5v7H6z"/>
+  <path fill="#bfcdf4" d="M6 9h4v5H6z"/>
+  <path fill="white" d="M6 9h3v3H6z"/>
+  <!-- Visor, with ice-blue reflections -->
+  <path fill="#151631" d="M17 5h11v1h2v2h2v7h-2v2h-2v1H17v-1h-2v-2h-2V9h1V7h3z"/>
+  <path fill="#255690" d="M17 6h10v1h2v1h1v2h1v4h-2v2h-2v1h-9v-1h-2v-2h-1V9h2z"/>
+  <path fill="#101c44" d="M19 9h11v5h-2v2h-9v-1h-2v-4h2z"/>
+  <path fill="#48dafa" d="M17 7h11v1h1v1H19v2h-2v2h-2V9h2zm3 9h6v1h-6z"/>
+  <path fill="#f4ffff" d="M18 7h5v1h-3v1h-2zm-2 3h2v2h-2z"/>
+  <path fill="#8ffaff" d="M22 11h2v3h-2zm5 0h2v3h-2z"/>
+</svg>

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#04040e">
+  <title>Starhop</title>
+  <link rel="icon" href="art/astronaut.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="art.js"></script>
+  <script defer src="game.js"></script>
+</head>
+<body>
+  <main id="game" aria-label="Starhop arcade game">
+    <canvas id="sky" aria-hidden="true"></canvas>
+    <canvas id="flight" aria-label="Avoid the pipes and the lunar surface. Each gap is worth one point."></canvas>
+    <header>
+      <div class="record" aria-label="Best score">
+        <svg viewBox="0 0 16 16" aria-hidden="true">
+          <path fill="#eb8421" d="M0 2h16v4h-1v2h-2v1h-3v2H9v2h3v2H4v-2h3v-2H6V9H3V8H1V6H0zm2 2v2h1v1h1V4zm10 0v3h1V6h1V4z" fill-rule="evenodd"/>
+          <path fill="#ffd049" d="M3 1h10v6h-2v2H9v1H7V9H5V7H3zM5 12h6v1H5zM0 2h3v1H1v3H0zm13 0h3v4h-1V3h-2z"/>
+          <path fill="#fff4ae" d="M4 1h7v1H5v4H4z"/>
+        </svg>
+        BEST <strong id="best">0</strong>
+      </div>
+      <div class="tools">
+        <button id="pause" aria-label="Pause" title="Pause (P)" hidden>
+          <svg viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg>
+        </button>
+        <button id="sound" aria-label="Sound" aria-pressed="true" title="Sound (M)">
+          <svg viewBox="0 0 16 16">
+            <path d="M1 6h3V5h1V4h1V3h2v10H6v-1H5v-1H4v-1H1z"/>
+            <path id="waves" d="M10 5h1v1h1v4h-1v1h-1zm2-3h1v1h1v1h1v2h1v4h-1v2h-1v1h-1v1h-1v-2h1v-2h1V6h-1V4h-1z"/>
+            <path id="cross" d="M10 5h2v2h2V5h2v2h-2v2h2v2h-2V9h-2v2h-2V9h2V7h-2z"/>
+          </svg>
+        </button>
+        <button id="fullscreen" aria-label="Full screen" title="Full screen (F)">
+          <svg viewBox="0 0 16 16"><path d="M1 1h6v2H3v4H1zm8 0h6v6h-2V3H9zM1 9h2v4h4v2H1zm12 0h2v6H9v-2h4z"/></svg>
+        </button>
+      </div>
+    </header>
+    <canvas id="score" aria-label="Score" hidden></canvas>
+    <section id="menu">
+      <h1><img src="art/starhop.svg" alt="Starhop"></h1>
+      <div id="pilot"><img src="art/astronaut.svg" alt=""></div>
+      <canvas id="message" hidden></canvas>
+      <div id="result" hidden></div>
+      <button id="play" aria-label="Play">
+        <svg viewBox="0 0 9 11"><path d="M0 0H2V1H3V2H5V3H6V4H8V5H9V6H8V7H6V8H5V9H3V10H2V11H0Z"/></svg>
+        <canvas id="label"></canvas>
+      </button>
+      <div id="hint"><kbd>Space</kbd>, click or tap to boost</div>
+    </section>
+    <div id="status" role="status"></div>
+  </main>
+</body>
+</html>
